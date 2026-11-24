@@ -1,0 +1,5 @@
+type,client,tx,amount
+deposit,1,10,10
+withdrawal,1,11,8
+dispute,1,10,ignored
+chargeback,1,10,999
